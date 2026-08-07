@@ -1,0 +1,9 @@
+# Ignorance is the default
+*
+
+# Keep this
+!.gitignore
+!.gitman
+
+# Files managed via git
+
