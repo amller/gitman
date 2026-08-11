@@ -13,7 +13,10 @@ gitman() {
         return 1
     }
 
-    test "${ABSOLUTE_PATH#"$GITIGNORE_ROOT"/}" = "$ABSOLUTE_PATH" && echo "Error: $1 is not under gitman root" && return 2
+    test "${ABSOLUTE_PATH#"$GITIGNORE_ROOT"/}" = "$ABSOLUTE_PATH" && {
+      echo "Error: $1 is not under gitman root"
+      return 2
+    }
 
 	local RELATIVE_PATH
 	RELATIVE_PATH="${ABSOLUTE_PATH#"$GITIGNORE_ROOT"/}"
