@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 gitman() {
     local GITIGNORE=~/.gitignore
     local HEADER_LINES=8
