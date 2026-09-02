@@ -14,13 +14,11 @@ That's what gitman does for you.
 
 ## Setup
 1. `git init` in your home directory
-2. Copy `.gitignore` and `.gitman` into your home directory
+2. Copy `.gitignore` and `.gitman.sh` into your home directory. Alternatively, you can create a symlink in your home directory for `.gitman.sh`.
 3. Add the following lines to your `.bashrc` file:
    ```bash
    # add gitman
-    if [ -f ~/.gitman ]; then
-    . ~/.gitman
-    fi
+   test -f ~/.gitman.sh && . ~/.gitman.sh
    ```
 4. Run `source ~/.bashrc`
 5. Be lazy and feel safe, because you only commit the files you explicitly whitelisted. 🚀
